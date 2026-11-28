@@ -1,0 +1,14 @@
+[
+  {
+    "descripcion": "sueldo ",
+    "monto": 1600000.0,
+    "categoria": "sueldo",
+    "fecha": "2026-11-28"
+  },
+  {
+    "descripcion": "cena",
+    "monto": -90000.0,
+    "categoria": "comida",
+    "fecha": "2026-11-28"
+  }
+]
